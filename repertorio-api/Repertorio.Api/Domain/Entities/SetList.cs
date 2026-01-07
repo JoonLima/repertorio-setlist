@@ -7,5 +7,4 @@ public class Setlist
     public DateTime DataCriacao { get; set; }
     public bool Ativo { get; set; }
     public ICollection<SetlistMusica> Musicas { get; set; } = [];
-
 }

@@ -102,3 +102,6 @@
 /home/jonathan/Projetos/repertorio/repertorio-api/Repertorio.Api/obj/Debug/net8.0/Repertorio.Api.pdb
 /home/jonathan/Projetos/repertorio/repertorio-api/Repertorio.Api/obj/Debug/net8.0/Repertorio.Api.genruntimeconfig.cache
 /home/jonathan/Projetos/repertorio/repertorio-api/Repertorio.Api/obj/Debug/net8.0/ref/Repertorio.Api.dll
+/home/jonathan/Projetos/repertorio/repertorio-api/Repertorio.Api/bin/Debug/net8.0/AutoMapper.dll
+/home/jonathan/Projetos/repertorio/repertorio-api/Repertorio.Api/bin/Debug/net8.0/AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+/home/jonathan/Projetos/repertorio/repertorio-api/Repertorio.Api/obj/Debug/net8.0/Repertorio.Api.sourcelink.json

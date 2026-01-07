@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Repertorio.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+907c253f4e2d6ab54b82eaeeea8de1a05fdee8b2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Repertorio.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Repertorio.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
